@@ -1,3 +1,32 @@
+# 🎨 AI Resume Tools Frontend (React + Material UI)
+
+A React frontend application that connects to Django APIs for:
+- 📝 **Resume Builder** → Generate AI-powered resumes.
+- 📄 **Resume Parser** → Upload and parse resumes (PDF/DOCX/TXT).
+
+The UI is built with **Material‑UI (MUI)** for a clean, professional design.
+
+---
+
+## 📂 Project Structure
+
+
+---
+
+## ⚙️ Requirements
+
+- Node.js 18+
+- React 18+
+- Material‑UI (MUI)
+- Axios
+- React Router
+
+Install dependencies:
+
+```bash
+npm install @mui/material @emotion/react @emotion/styled axios react-router-dom
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
