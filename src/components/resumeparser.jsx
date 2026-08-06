@@ -10,7 +10,7 @@ export default function ResumeParser() {
     const formData = new FormData();
     formData.append("resume", file);
 
-    const res = await API.post("/parse/", formData, {
+    const res = await API.post("parser/parse/", formData, {
       headers: { "Content-Type": "multipart/form-data" }
     });
     setParsed(res.data);

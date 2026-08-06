@@ -7,7 +7,7 @@ export default function ResumeBuilder() {
   const [resume, setResume] = useState("");
 
   const handleSubmit = async () => {
-    const res = await API.post("/resume/", form);
+    const res = await API.post("api/resume/", form);
     setResume(res.data.ai_resume);
   };
 
